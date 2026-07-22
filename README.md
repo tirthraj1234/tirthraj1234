@@ -5,7 +5,8 @@
 ### 💻 Full Stack Developer | 🚀 MCA Completed | 🌱 Lifelong Learner
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Python+%7C+Django+Developer;Building+Real+World+Projects;Always+Learning+New+Technologies" alt="Typing SVG" />
-
+<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F172A,100:38BDF8&text=Welcome%20to%20my%20GitHub&fontColor=ffffff&fontSize=35&animation=fadeIn"/>
 </div>
 
 ---
